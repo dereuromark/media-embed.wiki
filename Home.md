@@ -10,6 +10,7 @@ Contributions as PR - respecting the [coding standards of this project](http://w
 
 ## TODOs
 - Get embed local media working
+- Support [oembed json files](http://zenverse.net/php-oembed-embed-videos) to get more media infos
 - Complete tests for all 100+ servives (and cleanup)
 - Optimize regex
 - Optimize attributes and params
