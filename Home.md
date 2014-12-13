@@ -48,7 +48,7 @@ Example:
 - upon display of this markdown/bbcode board post, it will become `<iframe src="http://www.youtube.com/embed/G-Bn_kD6QN4" width="100%" height="385"></iframe>`
 
 
-#### Markdown syntax to use?
+#### Alternative Markdown syntax to use?
 
 http://comments.gmane.org/gmane.text.markdown.general/3049
 
