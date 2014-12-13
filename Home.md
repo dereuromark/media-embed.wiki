@@ -40,7 +40,13 @@ Check:
 
 ### Basic idea for textarea input (e.g. in forum/board software):
 Parse video URL and store a markdown syntax like version of it on save. Then upon display, reformat
-that markdown syntax into the embedded video/audio etc.
+that markdown/bbcode syntax into the embedded video/audio etc.
+
+Example: 
+- https://www.youtube.com/watch?v=G-Bn_kD6QN4
+- becomes `[video=youtube]G-Bn_kD6QN4[/video]`
+- upon display of this markdown/bbcode board post, it will become `<iframe src="http://www.youtube.com/embed/G-Bn_kD6QN4" width="100%" height="385"></iframe>`
+
 
 #### Markdown syntax to use?
 
