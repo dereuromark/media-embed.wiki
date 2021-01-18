@@ -26,7 +26,7 @@ Contributions as PR - respecting the [coding standards of this project](http://w
   <script type="text/javascript" src="http://www.godtube.com/embed/source/ID.js?...></script>...
   ```
 
-### Roadmap for CakePHP 3
+### Roadmap and Ideas
 Plugin of this, but improved, with a better API.
 
 Also:
